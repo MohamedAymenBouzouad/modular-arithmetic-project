@@ -5,17 +5,17 @@ Projet universitaire en Python. Tous les algorithmes sont dans un seul module,
 
 ## Contenu du module
 
-| Élément | Fonction ou classe |
-|---|---|
-| pgcd, Bézout, inverse modulaire | `gcd`, `extended_gcd`, `mod_inverse` |
-| Réduction de Barrett | `Barrett` |
-| Réduction et multiplication de Montgomery | `Montgomery` |
-| Exponentiation modulaire (square and multiply) | `mod_pow(base, exp, n, method)` |
-| Symbole de Jacobi | `jacobi` |
-| Test de Fermat | `is_prime_fermat` |
-| Test de Solovay-Strassen | `is_prime_solovay_strassen` |
-| Test de Miller-Rabin | `is_prime_miller_rabin` |
-| Programme interactif | `main` |
+| Élément                                        | Fonction ou classe                   |
+| ---------------------------------------------- | ------------------------------------ |
+| pgcd, Bézout, inverse modulaire                | `gcd`, `extended_gcd`, `mod_inverse` |
+| Réduction de Barrett                           | `Barrett`                            |
+| Réduction et multiplication de Montgomery      | `Montgomery`                         |
+| Exponentiation modulaire (square and multiply) | `mod_pow(base, exp, n, method)`      |
+| Symbole de Jacobi                              | `jacobi`                             |
+| Test de Fermat                                 | `is_prime_fermat`                    |
+| Test de Solovay-Strassen                       | `is_prime_solovay_strassen`          |
+| Test de Miller-Rabin                           | `is_prime_miller_rabin`              |
+| Programme interactif                           | `main`                               |
 
 ## Arborescence
 
@@ -80,3 +80,9 @@ python examples/benchmark.py
 
 Le détail de l'architecture, des méthodes et des mesures est dans
 `rapport_technique.md`.
+
+## Identification
+
+- **Nom et prénom :** BOUZOUAD Mohamed Aymen
+- **Matricule :** 232331201216
+- **Groupe :** Group3
